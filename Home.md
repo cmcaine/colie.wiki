@@ -22,7 +22,7 @@ Not investigated (but probably block based):
 
 * Determine if target file types are amenable to diff/patch.
     * Get example fileset for three consequtive versions
-    * https://community.bistudio.com/wiki/BankRev - PBOs can be diffed? Needs to be tested on linux, also apparently some pbos cannot be extracted by bankrev.
+    * https://community.bistudio.com/wiki/BankRev - PBOs can be diffed? Needs to be tested on linux. Some PBOs can be "rapified" (binarised?) and this may stop bankrev accessing them. mikero pbodll can rapify/derapify. Not sure it can diff. Linux build available. https://dev.withsix.com/projects/mikero-pbodll/wiki/DePbo_dll
 * If compression/packing is getting in the way, how expensive to unpack? Can an identical repacking be achieved (is an identical signature required?)?
 * Test if syncthing is doing anything cleverer than bittorrent for similar file updates.
     * If yes, find out what it is.
